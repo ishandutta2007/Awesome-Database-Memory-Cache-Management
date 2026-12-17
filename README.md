@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Working Set & WiredTiger Cache Management](https://mongodb.com)**  
-
-  Managed database platform optimizing WiredTiger internal cache sizing, index residency, and hot working set memory allocation with automated vertical auto-scaling and real-time memory profiler metrics.
-
-
-
-- **[Redis Cloud (Redis Enterprise)](https://redis.io)**  
-
-  Enterprise-grade managed in-memory data platform featuring active-active geo-distribution, Auto Tiering (DRAM + NVMe Flash), linear scaling, and sub-millisecond cache latency.
-
-
-
-- **[Dragonfly Cloud](https://dragonflydb.io)**  
-
-  Fully managed, multi-threaded in-memory data store built as a drop-in replacement for Redis and Memcached with shared-nothing architecture and high memory efficiency.
-
-
-
-- **[Hazelcast Viridian (Hazelcast Cloud)](https://hazelcast.com)**  
-
-  Managed distributed in-memory compute and caching platform combining ultra-fast key-value data grids with real-time stream processing.
-
-
-
-- **[Memcached Cloud / Amazon ElastiCache for Memcached](https://amazon.com)**  
-
-  Fully managed, multi-threaded, distributed memory object caching service designed to accelerate database-driven applications with simple horizontal node scaling.
-
-
-
-- **[Couchbase Capella (Memory-First Architecture)](https://couchbase.com)**  
-
-  Cloud-native NoSQL database-as-a-service built on a memory-first architecture with integrated managed caching, automatic working set ejection/warmup, and sub-millisecond key-value operations.
-
-
-
-- **[Aerospike Cloud](https://aerospike.com)**  
-
-  Managed real-time NoSQL data platform utilizing a patented Hybrid Memory Architecture (HMA) that stores primary indexes in DRAM and data directly on NVMe SSDs for predictable sub-millisecond performance at petabyte scale.
-
-
-
-- **[SAP HANA Cloud](https://sap.com)**  
-
-  Enterprise in-memory column-oriented relational database management system designed to store entire operational and analytical datasets in RAM for real-time HTAP workloads.
-
-
-
-- **[Volt Active Data (VoltDB)](https://voltactivedata.com)**  
-
-  In-memory, ACID-compliant distributed relational database engineered for high-velocity streaming decisions, real-time telco/fintech aggregations, and zero-latency state management.
-
-
-
-- **[SingleStore Helios](https://singlestore.com)**  
-
-  Cloud-native distributed SQL database featuring a three-tier universal storage engine that seamlessly manages hot rowstore data in memory and warm columnstore data on disk.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Memcached Cloud / Amazon ElastiCache for Memcached](https://amazon.com)** | Fully managed, multi-threaded, distributed memory object caching service designed to accelerate database-driven applications with simple horizontal node scaling. | Starts at ~$0.012–$0.02/hr (~$10–$15/month) for `t3`/`t4g` micro nodes | **12-Month Free Tier:** 750 hours/month of `cache.t2.micro` or `cache.t3.micro` + 15 GiB/month data transfer out (or $100 promotional credits on newer accounts) | **~$2.71T Market Cap** (~$797.5B TTM Revenue) |
+| **[SAP HANA Cloud](https://sap.com)** | Enterprise in-memory column-oriented relational database management system designed to store entire operational and analytical datasets in RAM for real-time HTAP workloads. | Pay-As-You-Go / CPEA consumption-based starting at minimum 1 vCPU / 16 GB RAM blocks | **Free Forever Tier (`hana-free`):** 1 vCPU, 16 GB RAM, 80 GB storage (stops nightly; deleted after 30 days inactive); **30-Day Trial** sandbox also available | **~$220B Market Cap** (~$42.4B Annual Revenue) |
+| **[MongoDB Atlas Working Set & WiredTiger Cache Management](https://mongodb.com)** | Managed database platform optimizing WiredTiger internal cache sizing, index residency, and hot working set memory allocation with automated vertical auto-scaling and real-time memory profiler metrics. | Flex Tier from ~$0.011/hr ($8–$30/month); Dedicated (M10) from ~$0.08/hr (~$57–$60/month) | **Free Forever Tier (M0):** 512 MB storage, shared RAM/vCPU, max 500 concurrent connections, 100 ops/sec, pauses after 30 days of inactivity | **~$24B Market Cap** (~$2.46B Annual Revenue) |
+| **[Redis Cloud (Redis Enterprise)](https://redis.io)** | Enterprise-grade managed in-memory data platform featuring active-active geo-distribution, Auto Tiering (DRAM + NVMe Flash), linear scaling, and sub-millisecond cache latency. | Essentials Tier from ~$5/month ($0.007/hr) for 250 MB; Pro Tier from ~$200/month | **Free Forever Tier:** 30 MB storage, 100 ops/sec, 30 concurrent connections, 5 GB/month network bandwidth | **$2B Valuation** (~$300M+ ARR) |
+| **[Hazelcast Viridian (Hazelcast Cloud)](https://hazelcast.com)** | Managed distributed in-memory compute and caching platform combining ultra-fast key-value data grids with real-time stream processing. | Pay-as-you-go Cloud Standard (usage-based compute & storage) | **14-Day Free Trial:** 1 development cluster (0.5–2 GiB storage), 1 member, no scaling/backups, pauses after 24 hours of inactivity | **~$700M Valuation** (~$10M–$32M Est. Revenue) |
+| **[Aerospike Cloud](https://aerospike.com)** | Managed real-time NoSQL data platform utilizing a patented Hybrid Memory Architecture (HMA) that stores primary indexes in DRAM and data directly on NVMe SSDs for predictable sub-millisecond performance at petabyte scale. | Consumption-based (provisioned compute instances + cloud management + metered network) | **60-Day Multi-Node Trial** for Cloud/Enterprise; **Free Community Edition** (self-hosted, up to 8 nodes and 2.5 TB data) | **~$500M–$1B+ Est. Valuation** (~$40M–$60M Est. ARR) |
+| **[SingleStore Helios](https://singlestore.com)** | Cloud-native distributed SQL database featuring a three-tier universal storage engine that seamlessly manages hot rowstore data in memory and warm columnstore data on disk. | Starts at ~$0.99/hr (`S-00`: 2 vCPUs / 16 GB RAM, 0.25 CR/hr at $3.96/CR) + $0.023–$0.040/GB/month storage | **Free Forever Shared Tier:** ~1 GB compressed (~4 GB total) storage on shared compute; **$500 Free Trial Credits** for Standard clusters | **~$500M Valuation** (>$123M ARR) |
+| **[Couchbase Capella (Memory-First Architecture)](https://couchbase.com)** | Cloud-native NoSQL database-as-a-service built on a memory-first architecture with integrated managed caching, automatic working set ejection/warmup, and sub-millisecond key-value operations. | Basic Tier from ~$0.15/node/hr; Developer Pro/Enterprise from ~$0.49–$0.66/hr | **Free Forever Tier:** 1 operational cluster node with ~8 GB RAM, data/index/query/vector search, and App Services | **~$260M ARR** (~$220M+ Revenue; Private) |
+| **[Dragonfly Cloud](https://dragonflydb.io)** | Fully managed, multi-threaded in-memory data store built as a drop-in replacement for Redis and Memcached with shared-nothing architecture and high memory efficiency. | Flex Tier from ~$36/month; Business Tier from $2,000/month | **Free Trial:** $25 in trial credits (no credit card required); **Self-Hosted Enterprise** free up to 100 vCPUs | **$21M Total Funding** (Private) |
+| **[Volt Active Data (VoltDB)](https://voltactivedata.com)** | In-memory, ACID-compliant distributed relational database engineered for high-velocity streaming decisions, real-time telco/fintech aggregations, and zero-latency state management. | AWS Marketplace pay-as-you-go from ~$2.85/hr (or BYOL) | **Enterprise Evaluation Trial** via sales; **Free Local Developer Edition** via Docker | **~$7.9M Est. Revenue** (~$48M–$55M Total Funding) |
 
 
 
