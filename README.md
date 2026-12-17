@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Memory-Cache-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Memory-Cache-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Memory-Cache-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Memory-Cache-Management?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -62,63 +62,63 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[RocksDB](https://github.com/facebook/rocksdb)** [![GitHub stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
+- **[RocksDB](https://github.com/facebook/rocksdb)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
   High-performance embeddable persistent key-value storage engine featuring configurable block caches, bloom filters, and write buffers.
 
-- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   Modern, multi-threaded in-memory datastore implementing novel algorithms (dash tables, B+tree dense sets) to achieve 25x higher throughput and superior memory efficiency over legacy single-threaded caches.
 
-- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   High-performance, Linux Foundation-backed open-source in-memory data structure store and cache forked from Redis, supporting strings, hashes, lists, sets, streams, and clustering.
 
-- **[Caffeine](https://github.com/ben-manes/caffeine)** [![GitHub stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers)  
+- **[Caffeine](https://github.com/ben-manes/caffeine)** [![GitHub_Stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers)  
   High-performance, near-optimal in-process caching library for Java 11+ using Window TinyLFU eviction to front database queries with asynchronous refresh-ahead.
 
-- **[BadgerDB](https://github.com/dgraph-io/badger)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
+- **[BadgerDB](https://github.com/dgraph-io/badger)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
   Fast, embeddable key-value store written in pure Go separating keys (in memory/LSM) from values (on SSD) for minimal RAM footprint.
 
-- **[Memcached](https://github.com/memcached/memcached)** [![GitHub stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
+- **[Memcached](https://github.com/memcached/memcached)** [![GitHub_Stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
   Battle-tested, high-performance, distributed memory object caching system using slab allocation and segmented LRU eviction to alleviate relational database load.
 
-- **[Groupcache](https://github.com/golang/groupcache)** [![GitHub stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
+- **[Groupcache](https://github.com/golang/groupcache)** [![GitHub_Stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
   Distributed caching and cache-filling library written in Go by Brad Fitzpatrick featuring peer-to-peer cache deduplication ("singleflight") to prevent thundering herds on databases.
 
-- **[KeyDB](https://github.com/Snapchat/KeyDB)** [![GitHub stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
+- **[KeyDB](https://github.com/Snapchat/KeyDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
   High-performance, multi-threaded open-source fork of Redis maintained by Snap featuring active-active replication, FLASH storage support, and sub-millisecond key expiration.
 
-- **[Garnet (Microsoft Research)](https://github.com/microsoft/garnet)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
+- **[Garnet (Microsoft Research)](https://github.com/microsoft/garnet)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
   Remote cache-store built by Microsoft Research in C#/.NET offering RESP protocol compatibility, tiered storage, multi-threaded lock-free execution, and ultra-low tail latency.
 
-- **[Twemproxy (nutcracker)](https://github.com/twitter/twemproxy)** [![GitHub stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
+- **[Twemproxy (nutcracker)](https://github.com/twitter/twemproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
   Fast, lightweight proxy built by Twitter for Memcached and Redis protocols that reduces open connections to backend cache servers and handles consistent hashing shards.
 
-- **[Hazelcast Platform (Open Source)](https://github.com/hazelcast/hazelcast)** [![GitHub stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
+- **[Hazelcast Platform (Open Source)](https://github.com/hazelcast/hazelcast)** [![GitHub_Stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
   Open-source distributed in-memory object store and compute engine designed for low-latency data caching, partitioned data grids, and microservice state sharing.
 
-- **[Apache Ignite](https://github.com/apache/ignite)** [![GitHub stars](https://img.shields.io/github/stars/apache/ignite?style=social&color=white)](https://github.com/apache/ignite/stargazers)  
+- **[Apache Ignite](https://github.com/apache/ignite)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ignite?style=social&color=white)](https://github.com/apache/ignite/stargazers)  
   Distributed in-memory database, caching, and compute platform featuring durable memory architecture that treats RAM and disk as a unified storage layer with full ACID SQL support.
 
-- **[Apache Kvrocks](https://github.com/apache/kvrocks)** [![GitHub stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
+- **[Apache Kvrocks](https://github.com/apache/kvrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
   Distributed key-value NoSQL database using RocksDB as its storage engine while remaining compatible with the Redis protocol, reducing memory cost for large datasets.
 
-- **[Ristretto (Dgraph)](https://github.com/dgraph-io/ristretto)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/ristretto?style=social&color=white)](https://github.com/dgraph-io/ristretto/stargazers)  
+- **[Ristretto (Dgraph)](https://github.com/dgraph-io/ristretto)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/ristretto?style=social&color=white)](https://github.com/dgraph-io/ristretto/stargazers)  
   High-performance, concurrent, memory-bound Go cache library utilizing TinyLFU admission and Sampled LFU eviction policies for near-optimal hit ratios.
 
-- **[Moka](https://github.com/moka-rs/moka)** [![GitHub stars](https://img.shields.io/github/stars/moka-rs/moka?style=social&color=white)](https://github.com/moka-rs/moka/stargazers)  
+- **[Moka](https://github.com/moka-rs/moka)** [![GitHub_Stars](https://img.shields.io/github/stars/moka-rs/moka?style=social&color=white)](https://github.com/moka-rs/moka/stargazers)  
   Fast, concurrent, thread-safe in-memory caching library for Rust inspired by Java's Caffeine, supporting size-aware eviction, time-to-live (TTL), and time-to-idle (TTI).
 
-- **[Apache Geode](https://github.com/apache/geode)** [![GitHub stars](https://img.shields.io/github/stars/apache/geode?style=social&color=white)](https://github.com/apache/geode/stargazers)  
+- **[Apache Geode](https://github.com/apache/geode)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/geode?style=social&color=white)](https://github.com/apache/geode/stargazers)  
   Low-latency, distributed in-memory data management system providing continuous querying, transactional consistency, and WAN replication.
 
-- **[Pelikan (Twitter)](https://github.com/twitter/pelikan)** [![GitHub stars](https://img.shields.io/github/stars/twitter/pelikan?style=social&color=white)](https://github.com/twitter/pelikan/stargazers)  
+- **[Pelikan (Twitter)](https://github.com/twitter/pelikan)** [![GitHub_Stars](https://img.shields.io/github/stars/twitter/pelikan?style=social&color=white)](https://github.com/twitter/pelikan/stargazers)  
   Unified, modular caching framework by Twitter supporting Memcached and Redis protocols with fine-grained memory slab and segment eviction policies.
 
-- **[CacheLib (Meta)](https://github.com/facebook/CacheLib)** [![GitHub stars](https://img.shields.io/github/stars/facebook/CacheLib?style=social&color=white)](https://github.com/facebook/CacheLib/stargazers)  
+- **[CacheLib (Meta)](https://github.com/facebook/CacheLib)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/CacheLib?style=social&color=white)](https://github.com/facebook/CacheLib/stargazers)  
   Pluggable C++ caching engine powering Meta's infrastructure, supporting hybrid DRAM + SSD (NVM) caching with thread-safe access and low overhead.
 
-- **[Infinispan](https://github.com/infinispan/infinispan)** [![GitHub stars](https://img.shields.io/github/stars/infinispan/infinispan?style=social&color=white)](https://github.com/infinispan/infinispan/stargazers)  
+- **[Infinispan](https://github.com/infinispan/infinispan)** [![GitHub_Stars](https://img.shields.io/github/stars/infinispan/infinispan?style=social&color=white)](https://github.com/infinispan/infinispan/stargazers)  
   Distributed in-memory key-value data store and cache from Red Hat supporting JCache, Hot Rod, and multi-site replication.
 
 ---
