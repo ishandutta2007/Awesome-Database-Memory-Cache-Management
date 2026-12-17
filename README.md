@@ -1,46 +1,49 @@
-# Awesome-Database-Memory-Cache-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Database Memory &amp; Cache Management — In-Memory Databases, Buffer Pool Optimization, and Distributed Caching" width="100%" />
+</p>
 
-## Top Database Memory & Cache Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Memory-Cache-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Memory-Cache-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Database Memory & Cache Management
 
+## ⚡ Top Database Memory & Cache Management Ecosystem
 
 **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
 *Focused on In-Memory Databases, Buffer Pool & Working Set Optimization, Distributed Caching & Eviction Engines*  
-
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database Memory & Cache Management**. These tools maximize throughput and minimize sub-millisecond latency through intelligent working set management, WiredTiger/InnoDB buffer pool tuning, multi-threaded in-memory data structures, tiered DRAM/NVMe storage, LRU/LFU eviction policies, and distributed read-through/write-behind caching layers across relational, NoSQL, and analytical workloads.
 
-
-
-**Examples** include MongoDB Working Set Management, Redis Enterprise, Dragonfly, Hazelcast, Memcached, Couchbase Memory-First, Aerospike, SAP HANA, VoltDB, and SingleStore (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, high-throughput in-memory key-value stores, PostgreSQL/MySQL buffer cache inspection extensions, distributed cache proxies, and embedded memory engines — ideal for backend engineers, DBAs, SREs, and high-frequency systems architects.
-
-
+**Keywords:** `in-memory database`, `distributed cache`, `buffer pool optimization`, `working set management`, `LRU/LFU eviction`, `DRAM NVMe tiering`, `sub-millisecond latency`, `Redis alternatives`, `Valkey`, `DragonflyDB`.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+- **Estimated Market Size:** In 2026, the global **In-Memory Database (IMDB)** market is valued at **$8.05B–$10.9B** (growing at ~13%–15% CAGR), while the broader **Data Caching & Distributed Grid** market accounts for **$8.7B–$11.5B** (~11%–12% CAGR), propelled by real-time AI/ML vector workloads, semantic caching, and sub-millisecond operational resilience requirements.
+- **Market Structure:** The sector is **moderately to highly fragmented** rather than winner-take-all—split across hyperscale cloud providers (AWS, Azure), enterprise monoliths (SAP, Oracle), specialized commercial vendors (Redis, Hazelcast, Couchbase), and a rapidly expanding wave of community-driven open-source forks and engines (such as Valkey and Dragonfly).
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,140 +58,93 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Dragonfly Cloud](https://dragonflydb.io)** | Fully managed, multi-threaded in-memory data store built as a drop-in replacement for Redis and Memcached with shared-nothing architecture and high memory efficiency. | Flex Tier from ~$36/month; Business Tier from $2,000/month | **Free Trial:** $25 in trial credits (no credit card required); **Self-Hosted Enterprise** free up to 100 vCPUs | **$21M Total Funding** (Private) |
 | **[Volt Active Data (VoltDB)](https://voltactivedata.com)** | In-memory, ACID-compliant distributed relational database engineered for high-velocity streaming decisions, real-time telco/fintech aggregations, and zero-latency state management. | AWS Marketplace pay-as-you-go from ~$2.85/hr (or BYOL) | **Enterprise Evaluation Trial** via sales; **Free Local Developer Edition** via Docker | **~$7.9M Est. Revenue** (~$48M–$55M Total Funding) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[RocksDB](https://github.com/facebook/rocksdb)** [![GitHub stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
+  High-performance embeddable persistent key-value storage engine featuring configurable block caches, bloom filters, and write buffers.
 
-
-- **[Valkey](https://github.com)**  
-
-  High-performance, Linux Foundation-backed open-source in-memory data structure store and cache forked from Redis, supporting strings, hashes, lists, sets, streams, and clustering.
-
-
-
-- **[Dragonfly](https://github.com)**  
-
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   Modern, multi-threaded in-memory datastore implementing novel algorithms (dash tables, B+tree dense sets) to achieve 25x higher throughput and superior memory efficiency over legacy single-threaded caches.
 
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+  High-performance, Linux Foundation-backed open-source in-memory data structure store and cache forked from Redis, supporting strings, hashes, lists, sets, streams, and clustering.
 
-
-- **[Memcached](https://github.com)**  
-
-  Battle-tested, high-performance, distributed memory object caching system using slab allocation and segmented LRU eviction to alleviate relational database load.
-
-
-
-- **[Garnet (Microsoft Research)](https://github.com)**  
-
-  Remote cache-store built by Microsoft Research in C#/.NET offering RESP protocol compatibility, tiered storage, multi-threaded lock-free execution, and ultra-low tail latency.
-
-
-
-- **[Apache Ignite](https://github.com)**  
-
-  Distributed in-memory database, caching, and compute platform featuring durable memory architecture that treats RAM and disk as a unified storage layer with full ACID SQL support.
-
-
-
-- **[Hazelcast Platform (Open Source)](https://github.com)**  
-
-  Open-source distributed in-memory object store and compute engine designed for low-latency data caching, partitioned data grids, and microservice state sharing.
-
-
-
-- **[KeyDB](https://github.com)**  
-
-  High-performance, multi-threaded open-source fork of Redis maintained by Snap featuring active-active replication, FLASH storage support, and sub-millisecond key expiration.
-
-
-
-- **[Kvrocks (Apache Kvrocks)](https://github.com)**  
-
-  Distributed key-value NoSQL database compatible with the Redis protocol that uses RocksDB as its storage engine to drastically reduce RAM costs for datasets larger than memory.
-
-
-
-- **[Pika](https://github.com)**  
-
-  Redis-protocol-compatible persistent huge-storage service backed by RocksDB, engineered to handle hundreds of gigabytes of cached data without hitting DRAM memory ceilings.
-
-
-
-- **[pg_buffercache (PostgreSQL)](https://github.com)**  
-
-  Core PostgreSQL extension providing real-time inspection of the shared buffer cache, revealing which relations and indexes occupy RAM and their usage counts.
-
-
-
-- **[pg_prewarm (PostgreSQL)](https://github.com)**  
-
-  Built-in PostgreSQL module allowing DBAs to manually or automatically preload hot tables and indexes into the OS page cache or PostgreSQL shared buffers after a restart.
-
-
-
-- **[ProxySQL](https://github.com)**  
-
-  High-performance, protocol-aware open-source MySQL/MariaDB proxy featuring built-in query result caching, connection pooling, and read/write splitting to protect database memory.
-
-
-
-- **[PgBouncer](https://github.com)**  
-
-  Lightweight connection pooler for PostgreSQL that drastically reduces per-connection backend process memory overhead and prevents out-of-memory (OOM) spikes under high concurrency.
-
-
-
-- **[ReadySet](https://github.com)**  
-
-  Lightweight, wire-compatible SQL caching engine for PostgreSQL and MySQL that incrementally maintains materialized query results in memory without code changes.
-
-
-
-- **[Varnish Cache](https://github.com)**  
-
-  High-speed HTTP accelerator and reverse-proxy cache designed to serve database-backed API responses directly from RAM at tens of thousands of requests per second.
-
-
-
-- **[Groupcache](https://github.com)**  
-
-  Distributed caching and cache-filling library written in Go by Brad Fitzpatrick featuring peer-to-peer cache deduplication ("singleflight") to prevent thundering herds on databases.
-
-
-
-- **[Ristretto (Dgraph)](https://github.com)**  
-
-  High-performance, concurrent, memory-bound Go cache library utilizing TinyLFU admission and Sampled LFU eviction policies for near-optimal hit ratios.
-
-
-
-- **[Caffeine](https://github.com)**  
-
+- **[Caffeine](https://github.com/ben-manes/caffeine)** [![GitHub stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers)  
   High-performance, near-optimal in-process caching library for Java 11+ using Window TinyLFU eviction to front database queries with asynchronous refresh-ahead.
 
+- **[BadgerDB](https://github.com/dgraph-io/badger)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
+  Fast, embeddable key-value store written in pure Go separating keys (in memory/LSM) from values (on SSD) for minimal RAM footprint.
 
+- **[Memcached](https://github.com/memcached/memcached)** [![GitHub stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
+  Battle-tested, high-performance, distributed memory object caching system using slab allocation and segmented LRU eviction to alleviate relational database load.
 
-- **[Moka](https://github.com)**  
+- **[Groupcache](https://github.com/golang/groupcache)** [![GitHub stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
+  Distributed caching and cache-filling library written in Go by Brad Fitzpatrick featuring peer-to-peer cache deduplication ("singleflight") to prevent thundering herds on databases.
 
-  Fast, concurrent, thread-safe in-memory caching library for Rust inspired by Java's Caffeine, supporting size-aware eviction, time-to-live (TTL), and time-to-idle (TTI).
+- **[KeyDB](https://github.com/Snapchat/KeyDB)** [![GitHub stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
+  High-performance, multi-threaded open-source fork of Redis maintained by Snap featuring active-active replication, FLASH storage support, and sub-millisecond key expiration.
 
+- **[Garnet (Microsoft Research)](https://github.com/microsoft/garnet)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
+  Remote cache-store built by Microsoft Research in C#/.NET offering RESP protocol compatibility, tiered storage, multi-threaded lock-free execution, and ultra-low tail latency.
 
-
-- **[Twemproxy (nutcracker)](https://github.com)**  
-
+- **[Twemproxy (nutcracker)](https://github.com/twitter/twemproxy)** [![GitHub stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
   Fast, lightweight proxy built by Twitter for Memcached and Redis protocols that reduces open connections to backend cache servers and handles consistent hashing shards.
 
+- **[Hazelcast Platform (Open Source)](https://github.com/hazelcast/hazelcast)** [![GitHub stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
+  Open-source distributed in-memory object store and compute engine designed for low-latency data caching, partitioned data grids, and microservice state sharing.
 
+- **[Apache Ignite](https://github.com/apache/ignite)** [![GitHub stars](https://img.shields.io/github/stars/apache/ignite?style=social&color=white)](https://github.com/apache/ignite/stargazers)  
+  Distributed in-memory database, caching, and compute platform featuring durable memory architecture that treats RAM and disk as a unified storage layer with full ACID SQL support.
 
-### Additional Strong Open-Source Options
+- **[Apache Kvrocks](https://github.com/apache/kvrocks)** [![GitHub stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
+  Distributed key-value NoSQL database using RocksDB as its storage engine while remaining compatible with the Redis protocol, reducing memory cost for large datasets.
 
+- **[Ristretto (Dgraph)](https://github.com/dgraph-io/ristretto)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/ristretto?style=social&color=white)](https://github.com/dgraph-io/ristretto/stargazers)  
+  High-performance, concurrent, memory-bound Go cache library utilizing TinyLFU admission and Sampled LFU eviction policies for near-optimal hit ratios.
 
+- **[Moka](https://github.com/moka-rs/moka)** [![GitHub stars](https://img.shields.io/github/stars/moka-rs/moka?style=social&color=white)](https://github.com/moka-rs/moka/stargazers)  
+  Fast, concurrent, thread-safe in-memory caching library for Rust inspired by Java's Caffeine, supporting size-aware eviction, time-to-live (TTL), and time-to-idle (TTI).
 
-- **[Apache Geode](https://github.com)** — Low-latency, distributed in-memory data management system providing continuous querying, transactional consistency, and WAN replication.
+- **[Apache Geode](https://github.com/apache/geode)** [![GitHub stars](https://img.shields.io/github/stars/apache/geode?style=social&color=white)](https://github.com/apache/geode/stargazers)  
+  Low-latency, distributed in-memory data management system providing continuous querying, transactional consistency, and WAN replication.
 
-- **[Infinispan](https://github.com)** — Distributed in-memory key-value data store and cache from Red Hat supporting JCache, Hot Rod, and multi-site replication.
+- **[Pelikan (Twitter)](https://github.com/twitter/pelikan)** [![GitHub stars](https://img.shields.io/github/stars/twitter/pelikan?style=social&color=white)](https://github.com/twitter/pelikan/stargazers)  
+  Unified, modular caching framework by Twitter supporting Memcached and Redis protocols with fine-grained memory slab and segment eviction policies.
 
-- **[BadgerDB](https://github.com)** — Fast, embeddable key-value store written in pure Go separating keys (in memory/LSM) from values (on SSD) for minimal RAM footprint.
+- **[CacheLib (Meta)](https://github.com/facebook/CacheLib)** [![GitHub stars](https://img.shields.io/github/stars/facebook/CacheLib?style=social&color=white)](https://github.com/facebook/CacheLib/stargazers)  
+  Pluggable C++ caching engine powering Meta's infrastructure, supporting hybrid DRAM + SSD (NVM) caching with thread-safe access and low overhead.
 
-- **[RocksDB](https://github.com)** — High-performance embeddable persistent key-value storage engine featuring configurable block caches, bloom filters, and write buffers.
+- **[Infinispan](https://github.com/infinispan/infinispan)** [![GitHub stars](https://img.shields.io/github/stars/infinispan/infinispan?style=social&color=white)](https://github.com/infinispan/infinispan/stargazers)  
+  Distributed in-memory key-value data store and cache from Red Hat supporting JCache, Hot Rod, and multi-site replication.
+
+---
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Memory-Cache-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Memory-Cache-Management&type=date&legend=top-left)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are always welcome! Feel free to open a Pull Request to add new SaaS platforms, open-source caching engines, or updated benchmarks. Please keep descriptions factual and include official links.
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Database Memory & Cache Management**! 🙏  
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own stack
+- 📢 **Share** it with your engineering team and community
+
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github" alt="Sponsor on GitHub" />
+</a>
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
+</a>
